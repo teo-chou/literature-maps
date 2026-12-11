@@ -44,8 +44,9 @@
 
 ## 俄罗斯文学
 
-- 《卡拉马佐夫兄弟》陀思妥耶夫斯基 [在线阅读](the-brothers-karamazov.pdf)
 - 《大师和玛格丽特》布尔加科夫 [在线阅读](da-shi-he-ma-ge-li-te.pdf)
+- 《卡拉马佐夫兄弟》陀思妥耶夫斯基 [在线阅读](the-brothers-karamazov.pdf)
+- 《日瓦戈医生》鲍里斯·帕斯捷尔纳克 [在线阅读](ri-wa-ge-yi-sheng.pdf)
 
 ## 日本文学
 
