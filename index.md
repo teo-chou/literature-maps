@@ -42,6 +42,7 @@
 - 《树上的男爵》伊塔洛·卡尔维诺 [在线阅读](shu-shang-de-nan-jue.pdf)
 - 《献给阿尔吉侬的花束》丹尼尔·凯斯 [在线阅读](xian-gei-a-er-ji-nong-de-hua-shu.pdf)
 - 《雅各布·冯·贡腾》罗伯特·瓦尔泽 [在线阅读](ya-ge-bu-feng-gong-teng.pdf)
+- 《在轮下》赫尔曼·黑塞 [在线阅读](zai-lun-xia.pdf)
 
 ## 俄罗斯文学
 
